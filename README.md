@@ -6,7 +6,7 @@ src="https://cdn.dribbble.com/userupload/41869260/file/original-a181a8c6c451aa6b
                                   
 - I’m currently learning Full Stack in Java and Integrating AI to my workflow
 - Engineeing at SMVEC
-- Fun fact: I love to Sketch.
+- Fun fact: I love to Sketch
 
 
 ### I code in
